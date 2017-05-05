@@ -1,6 +1,6 @@
 To subclass nDDict you can use this minimal template:
 
-``matlab
+```matlab
 classdef mySubclass < nDDict
   % mySubclass class inherets from the nDDict class
   
@@ -11,13 +11,13 @@ classdef mySubclass < nDDict
   end
 
 end
-``
+```
 
 ***
 
 To subclass nDDictAxis, you must also subclass nDDict with this minimal template:
 
-``matlab
+```matlab
 classdef mySubclass < nDDict
   % mySubclass class inherets from the nDDict class
   
@@ -28,9 +28,9 @@ classdef mySubclass < nDDict
   end
 
 end
-``
+```
 
-``matlab
+```matlab
 classdef myAxisSubclass < nDDictAxis
 end
-``
+```
