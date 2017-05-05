@@ -1,4 +1,4 @@
 Welcome to the MDD wiki!
 
 Learn about:
-* [Subclassing MDD]()
+* [Subclassing MDD](https://github.com/davestanley/MDD/wiki/Subclassing-MDD)
