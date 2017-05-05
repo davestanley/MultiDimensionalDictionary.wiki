@@ -29,4 +29,6 @@ end
 '''
 
 '''matlab
+classdef myAxisSubclass < nDDictAxis
+end
 '''
