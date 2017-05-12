@@ -1,9 +1,9 @@
-Welcome to the MDD wiki!
+### Welcome to the MDD wiki!
 
 <br>
 
 Learn about:
-% [User Tips](https://github.com/davestanley/MDict/wiki/User-Tips)
+* [User Tips](https://github.com/davestanley/MDict/wiki/User-Tips)
 * [Subclassing MDD](https://github.com/davestanley/MDD/wiki/Subclassing-MDD)
 
 Developer Notes:
