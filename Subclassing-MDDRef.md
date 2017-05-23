@@ -1,4 +1,4 @@
-To subclass MDDRef and it's MDD property you can use this minimal template:
+To subclass MDDRef and it's [MDD](https://github.com/davestanley/MultiDimensionalDictionary/wiki/Subclassing-MDD) property you can use this minimal template:
 
 ```matlab
 classdef mySubclass < MDDRef & matlab.mixin.Copyable
