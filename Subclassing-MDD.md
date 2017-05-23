@@ -1,13 +1,13 @@
-To subclass nDDict you can use this minimal template:
+To subclass MDD you can use this minimal template:
 
 ```matlab
-classdef mySubclass < nDDict
-  % mySubclass class inherets from the nDDict class
+classdef mySubclass < MDD
+  % mySubclass class inherets from the MDD class
   
   properties (Access = private)
     data_pr        % Storing the actual data (multi-dimensional matrix or cell array)
-    axis_pr        % 1xNdims - array of nDDictAxis classes for each axis. Ndims = ndims(data)
-    axisClass = nDDictAxis
+    axis_pr        % 1xNdims - array of MDDAxis classes for each axis. Ndims = ndims(data)
+    axisClass = MDDAxis
   end
   
   methods (Static)
@@ -45,11 +45,11 @@ end
 
 ***
 
-To subclass nDDictAxis, you must also subclass nDDict with this minimal template:
+To subclass MDDAxis, you must also subclass MDD with this minimal template:
 
 ```matlab
-classdef mySubclass < nDDict
-  % mySubclass class inherets from the nDDict class
+classdef mySubclass < MDD
+  % mySubclass class inherets from the MDD class
   
   properties (Access = private)
     data_pr        % Storing the actual data (multi-dimensional matrix or cell array)
@@ -65,6 +65,6 @@ end
 ```
 
 ```matlab
-classdef myAxisSubclass < nDDictAxis
+classdef myAxisSubclass < MDDAxis
 end
 ```
