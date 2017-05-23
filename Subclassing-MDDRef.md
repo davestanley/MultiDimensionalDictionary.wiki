@@ -5,17 +5,17 @@ classdef mySubclass < MDDRef & matlab.mixin.Copyable
   % mySubclass class inherets from the MDDRef class
   
   properties (Access = private)
-    baseObj
-    baseObjClass = MDDsubclass
+    valueObj
+    valueObjClass = MDDsubclass
   end
   
   methods
     
     function obj = mySubclass(varargin)
       metaObj = ? mySubclass;
-      baseObjClass = metaObj.PropertyList(strcmp('baseObjClass', {metaObj.PropertyList.Name})).DefaultValue;
+      valueObjClass = metaObj.PropertyList(strcmp('valueObjClass', {metaObj.PropertyList.Name})).DefaultValue;
       
-      obj@MDDRef(baseObjClass, varargin{:});
+      obj@MDDRef(valueObjClass, varargin{:});
     end
     
   end
