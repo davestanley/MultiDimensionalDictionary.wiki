@@ -45,8 +45,17 @@ end
 
 ***
 
-To subclass MDDAxis, you may:
+To subclass MDDAxis, use this template:
+
+```matlab
+classdef myAxisSubclass < MDDAxis
+end
+```
+
+To add myAxisSubclass to an MDD object:
 1) call `obj = MDD(axisSubclass)`
+
+To add myAxisSubclass to an MDD subclass object:
 2) subclass MDD with this minimal template:
 
 ```matlab
@@ -63,10 +72,5 @@ classdef mySubclass < MDD
     % Same as above
   end
 
-end
-```
-
-```matlab
-classdef myAxisSubclass < MDDAxis
 end
 ```
