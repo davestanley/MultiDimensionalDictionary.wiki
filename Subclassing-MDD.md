@@ -53,10 +53,9 @@ end
 ```
 
 To add myAxisSubclass to an MDD object:
-1) call `obj = MDD(axisSubclass)`
+`obj = MDD(axisSubclass)` or `obj = MDD(axisSubclass, MDD_args)`
 
 To add myAxisSubclass to an MDD subclass object:
-2) subclass MDD with this minimal template:
 
 ```matlab
 classdef mySubclass < MDD
