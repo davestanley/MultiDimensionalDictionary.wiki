@@ -45,7 +45,9 @@ end
 
 ***
 
-To subclass MDDAxis, you must also subclass MDD with this minimal template:
+To subclass MDDAxis, you may:
+1) call `obj = MDD(axisSubclass)`
+2) subclass MDD with this minimal template:
 
 ```matlab
 classdef mySubclass < MDD
